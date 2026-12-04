@@ -14,7 +14,7 @@
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-04T12:30:00.641316+00:00_
+_Generated: 2026-12-04T14:20:05.822716+00:00_
 
 ### English Dealer
 

@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-11-28T15:02:05.901280+00:00",
+  "validatedAt": "2026-12-04T12:29:59.279045+00:00",
   "source": "ANAF",
   "brand": "Playtech",
   "anaf": {
@@ -56,25 +56,7 @@
     "onrcStatus": 0,
     "onrcStatusLabel": "Funcțiune"
   },
-  "peviitor": {
-    "id": "36623077",
-    "company": "PTR LIVE TECHNOLOGIES SRL",
-    "brand": "Playtech",
-    "status": "activ",
-    "location": [
-      "MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GEORGE ENESCU, NR.11-11A, PARTER B (121.65 MP). MEZANIN B (108.17 MP) . ETAJUL 2 (225.56 MP). ETAJUL 3 (533.57 MP). ETAJUL 4 (566.36 MP). ETAJUL 7 (155.80 MP). CAME"
-    ],
-    "website": [
-      "https://www.playtech.com"
-    ],
-    "career": [
-      "https://careers.smartrecruiters.com/Playtech"
-    ],
-    "lastScraped": "2026-11-27",
-    "scraperFile": "https://github.com/amaliatanase/playtech-scraper/actions/workflows/scrape.yml",
-    "_version_": 1883028264826437632,
-    "_root_": "36623077"
-  },
+  "peviitor": null,
   "summary": {
     "company": "PTR LIVE TECHNOLOGIES SRL",
     "cif": "36623077",

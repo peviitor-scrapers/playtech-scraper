@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-06T15:14:37.720205+00:00",
+  "validatedAt": "2026-12-07T18:26:57.126631+00:00",
   "source": "ANAF",
   "brand": "Playtech",
   "anaf": {
@@ -62,7 +62,9 @@
     "brand": "Playtech",
     "status": "activ",
     "location": [
-      "MUNICIPIUL BUCUREŞTI, SECTOR 1, STR GEORGE ENESCU, NR.11-11A, PARTER B (121.65 MP). MEZANIN B (108.17 MP) . ETAJUL 2 (225.56 MP). ETAJUL 3 (533.57 MP). ETAJUL 4 (566.36 MP). ETAJUL 7 (155.80 MP). CAME"
+      "judet: Bucureşti",
+      "localitate: Bucureşti Sectorul 1",
+      "adresa: România, Bucureşti, Bucureşti Sectorul 1, GEORGE ENESCU, 11-11A, 1, PARTER B (121,65 MP), MEZANIN B (108,17 MP) , ETAJUL 2 (225,56 MP), ETAJUL 3 (533,57 MP), ETAJUL 4 (566,36 MP), ETAJUL 7 (155,80 MP), CAMERA GE11 DE LA SUBSOL, NIVELUL -3 (34,5 MP) DIN CLADIREA DE BIROURI SI MANSARDA DIN VILA ISTORICA (243,43 MP)"
     ],
     "website": [
       "https://www.playtech.com"
@@ -70,9 +72,12 @@
     "career": [
       "https://careers.smartrecruiters.com/Playtech"
     ],
-    "lastScraped": "2026-12-05",
+    "lastScraped": "2026-12-06",
     "scraperFile": "https://github.com/amaliatanase/playtech-scraper/actions/workflows/scrape.yml",
-    "_version_": 1883749577750740992,
+    "brands": [
+      "Playtech"
+    ],
+    "_version_": 1883904353516912645,
     "_root_": "36623077"
   },
   "summary": {

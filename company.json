@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-11T22:52:37.127479+00:00",
+  "validatedAt": "2026-12-12T21:33:33.651840+00:00",
   "source": "ANAF",
   "brand": "Playtech",
   "anaf": {
@@ -70,9 +70,9 @@
     "career": [
       "https://careers.smartrecruiters.com/Playtech"
     ],
-    "lastScraped": "2026-12-10",
+    "lastScraped": "2026-12-11",
     "scraperFile": "https://github.com/amaliatanase/playtech-scraper/actions/workflows/scrape.yml",
-    "_version_": 1884228025773457408,
+    "_version_": 1884322065485398016,
     "_root_": "36623077"
   },
   "summary": {
